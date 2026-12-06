@@ -1,0 +1,16 @@
+{
+  "mode": "interactive",
+  "depth": "standard",
+  "workflow": {
+    "research": true,
+    "plan_check": true,
+    "verifier": true,
+    "ui_phase": true,
+    "tracer_first": true
+  },
+  "engineering": {
+    "gravitas_enabled": true,
+    "require_lint_test_build_per_phase": true,
+    "language": "javascript-jsx"
+  }
+}

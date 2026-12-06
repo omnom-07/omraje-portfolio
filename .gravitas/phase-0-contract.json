@@ -1,0 +1,29 @@
+{
+  "mode": "implement",
+  "phase": "0",
+  "objective": "Initialize Phase 0 governance, GSD planning files, missing UI/font/test dependencies, Vitest configuration, and Vite chunk splitting",
+  "acceptance_criteria": [
+    "Git repository initialized without modifying Gravitas configuration",
+    "GSD planning files created under .planning/",
+    "Missing Phase 0 dependencies installed with zero duplicate libraries",
+    "Vitest configured and baseline test passes via npm test",
+    "npm run lint passes with 0 warnings",
+    "npm run build succeeds cleanly with Tailwind CSS v4 preserved"
+  ],
+  "non_goals": [
+    "Do not build UI components, design tokens, or portfolio pages in Phase 0",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "package.json",
+    "package-lock.json",
+    "vite.config.js",
+    "src/test/setup.js",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}
