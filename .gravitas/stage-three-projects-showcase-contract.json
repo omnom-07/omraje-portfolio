@@ -1,0 +1,28 @@
+{
+  "stage": "Project Showcase Expansion: NetColor, Airport Operations & Integrated Cargo",
+  "objective": "Integrate all 9 project screenshots (3 each for NetColor, Airport Operations Management System, and Integrated Cargo System) with verified descriptions, categories, highlights, and swipeable/clickable ComicCardStack galleries across Work and ProjectDrawer without altering unrelated portfolio sections.",
+  "allowed_write_scope": [
+    ".gravitas/stage-three-projects-showcase-contract.json",
+    "public/assets/**",
+    "src/data/projects.js",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/components/sections/ContactSection.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

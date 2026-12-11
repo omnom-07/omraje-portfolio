@@ -1,0 +1,27 @@
+{
+  "stage": "Stage 5-7: Motion Polish, Responsive Recomposure & Final Release Verification",
+  "objective": "Refine composite comic-panel tilts/hovers, sparing sound-effect reveals, reduced-motion safety, update Vitest assertions across all comic chapters, and verify desktop/tablet/mobile viewports plus full Gravitas release checks.",
+  "allowed_write_scope": [
+    ".planning/ROADMAP.md",
+    ".planning/STATE.md",
+    ".gravitas/stage-5-6-contract.json",
+    "src/styles/motion.css",
+    "src/main.jsx",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/PhilosophySection.jsx",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

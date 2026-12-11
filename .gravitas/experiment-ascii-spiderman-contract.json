@@ -1,0 +1,25 @@
+{
+  "stage": "Experimental Feature: Animated Canvas ASCII Spider-Man",
+  "objective": "Create a completely reversible, feature-flagged (ENABLE_ASCII_SPIDERMAN) Canvas image-to-ASCII Spider-Man Easter egg hanging cleanly in the upper-right area of HeroSection without disrupting existing typography, navigation, buttons, layout, or tests.",
+  "allowed_write_scope": [
+    ".gravitas/experiment-ascii-spiderman-contract.json",
+    "public/assets/experimental/**",
+    "src/experiments/ascii-spiderman/**",
+    "src/components/sections/HeroSection.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/WorkMasonrySection.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/components/overlays/ProjectDrawer.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

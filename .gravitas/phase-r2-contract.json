@@ -1,0 +1,30 @@
+{
+  "mode": "implement",
+  "phase": "R2",
+  "objective": "Redesign SiteHeader into a minimal 3-zone bar and HeroSection around oversized OMRAJE DAWALE hybrid typography, asymmetric whitespace, availability dot, Pune/IST detail, and zero R3F 3D sculpture",
+  "acceptance_criteria": [
+    "SiteHeader renders minimal 3-zone navigation (wordmark left, Home/Work/About/Contact center, understated contact link right) with responsive mobile layout",
+    "HeroSection centers around oversized OMRAJE DAWALE typography using EditorialHeading (sans + italic serif accents) and removes Three.js/R3F sculpture completely",
+    "HeroSection displays exact subtitle 'Computer Science Student | AI & ML | Software Development', minimal availability indicator with subtle non-glowing status dot, short identity intro, and Pune, India / IST time detail",
+    "No gradients, glowing effects, or excessive animations; prefers-reduced-motion respected",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not redesign WorkMasonrySection, ProjectCard, PhilosophySection, AboutSection, or ContactSection yet (Phases R3-R4)",
+    "Do not delete src/components/canvas/ files or rewrite the application",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/styles/motion.css",
+    "src/data/portfolio.js",
+    "src/components/ui/EditorialHeading.jsx",
+    "src/components/layout/SiteHeader.jsx",
+    "src/components/sections/HeroSection.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

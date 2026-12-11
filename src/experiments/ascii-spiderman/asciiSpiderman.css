@@ -1,0 +1,42 @@
+/* Isolated positioning & sizing for the experimental Canvas ASCII Spider-Man Easter egg */
+
+.ascii-spiderman-anchor {
+  position: absolute;
+  top: 0;
+  right: 92px;
+  z-index: 20;
+  width: 70px;
+  height: 114px;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .ascii-spiderman-anchor {
+    right: 112px;
+    width: 112px;
+    height: 178px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ascii-spiderman-anchor {
+    right: 365px;
+    width: 146px;
+    height: 236px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .ascii-spiderman-anchor {
+    right: 26.5%;
+    width: 162px;
+    height: 256px;
+  }
+}
+
+.ascii-spiderman-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

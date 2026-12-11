@@ -1,0 +1,34 @@
+{
+  "mode": "implement",
+  "phase": "R3",
+  "objective": "Redesign Selected Work into an asymmetric editorial showcase for the 6 real projects, expand ProjectDrawer to support all 8 structured case study sections, and create the typographic PhilosophySection",
+  "acceptance_criteria": [
+    "projects.js encodes exact 001-006 ordering, titles, subtitles, verified tech (YOLOv8, OpenCV, MediaPipe, Graph Coloring), and honest placeholders for missing details",
+    "WorkMasonrySection and ProjectCard present an alternating asymmetric large-preview editorial layout with 1px dividers, CategoryFilter, RevealImage, and subtle CrosshairReticle",
+    "NetColor visual plate reflects Graph Coloring & Algorithmic Problem Solving rather than color swatches",
+    "ProjectDrawer supports Overview, Problem statement, Proposed solution, Technical architecture, Technology stack, My contribution, Key implementation details, and GitHub/live demo link status",
+    "PhilosophySection renders 01 Curiosity, 02 Experimentation, 03 Systems Thinking, and 04 Continuous Improvement as a hairline editorial typographic composition",
+    "npm run lint, npm test, npm run build, Gravitas run-checks.sh, and live browser inspection pass"
+  ],
+  "non_goals": [
+    "Do not begin Phase R4 (AboutSection, ContactSection, SiteFooter redesign)",
+    "Do not invent project metrics, achievements, or fake screenshots",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "medium",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/data/projects.js",
+    "src/data/capabilities.js",
+    "src/components/sections/ProjectVisualPlate.jsx",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/sections/WorkMasonrySection.jsx",
+    "src/components/sections/PhilosophySection.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

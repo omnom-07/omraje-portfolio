@@ -1,0 +1,25 @@
+{
+  "stage": "Personalisation: Verified Technology Stack & Transmission Channels",
+  "objective": "Replace all capability stack placeholders with verified technologies across categories 01-06 and update Transmission Channels + Email copy actions with real GitHub, LinkedIn, Instagram, and email links without redesigning existing sections.",
+  "allowed_write_scope": [
+    ".gravitas/stage-stack-social-links-contract.json",
+    "src/data/capabilities.js",
+    "src/data/portfolio.js",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/BeyondSection.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

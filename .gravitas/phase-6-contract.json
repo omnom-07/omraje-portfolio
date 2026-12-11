@@ -1,0 +1,25 @@
+{
+  "mode": "implement",
+  "phase": "6",
+  "objective": "Execute comprehensive performance, accessibility, responsive, animation, security, and SEO audit; apply surgical fixes for genuine findings; and run final Gravitas release verification",
+  "acceptance_criteria": [
+    "All WCAG 2.1 contrast ratios for palette tokens verified mathematically",
+    "Animation audit confirms zero transition: all, zero scale(0) entrances, pointer-gated hovers, and synced Lenis/GSAP ScrollTrigger refresh",
+    "Heading hierarchy, keyboard navigation, focus management, and reduced-motion verified",
+    "Bundle analysis confirms Three.js/R3F lazy chunking with zero entry preload",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not redesign completed sections",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/",
+    "index.html"
+  ],
+  "verification": "suite"
+}

@@ -1,0 +1,32 @@
+{
+  "mode": "implement",
+  "phase": "5",
+  "objective": "Implement ContactSection with one-click copy and Sonner feedback, structured GitHub/LinkedIn/Instagram/Email links, complete SiteFooter with live local time and copyright, and SEO metadata in index.html",
+  "acceptance_criteria": [
+    "ContactSection renders editorial invitation, prominent email, one-click copy button with Sonner confirmation, and graceful clipboard fallback",
+    "Structured social links include GitHub, LinkedIn, Instagram, and Email with editable placeholders and zero invented personal accounts",
+    "SiteFooter includes minimal copyright notice, technology/design credits, live local time updated once per minute, and Lenis scroll-to-top button",
+    "index.html includes title, meta description, Open Graph metadata, and theme-color without fabricated domains or deployment URLs",
+    "Keyboard navigation, accessibility landmarks, and prefers-reduced-motion support preserved",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not unnecessarily modify Phases 1-4 components",
+    "Do not invent domains, deployment URLs, social handles, or profile images",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "index.html",
+    "src/test/setup.js",
+    "src/data/portfolio.js",
+    "src/components/sections/ContactSection.jsx",
+    "src/components/layout/SiteFooter.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

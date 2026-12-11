@@ -1,36 +1,38 @@
-# Personal Developer Portfolio
+# OM DAWALE — THE AMAZING PORTFOLIO ("THE AMAZING OM.")
 
 ## What This Is
 
-An editorial, creative-developer personal portfolio built with React, Vite, Tailwind CSS v4, Motion, GSAP, Lenis, Three.js, React Three Fiber, and Drei. It combines warm editorial minimalism with Pinterest-inspired asymmetric project layouts and subtle, tactile 3D craftsmanship.
+An interactive, vintage 1960s–1980s Spider-Man-inspired comic-book developer portfolio for **Omraje Dawale** built on the existing React 19, Vite 8, Tailwind CSS v4, Motion, GSAP, and Lenis architecture.
 
-## Core Projects
+It presents **Omraje Dawale** as a technical builder and whole person:
+- Artificial Intelligence & Machine Learning (AIML) undergraduate at **VIT Pune**
+- Focused on software engineering, AI/ML, backend development, and building practical applications
+- District-level hockey player & former school team captain
+- Zonal-level football player
+- Interested in motorsport, music, and Spider-Man (Andrew Garfield interpretation as personal reference; classic printed 1960s–1980s comic books as visual language)
 
-All portfolio project entries represent real projects owned by the user:
+## Core Projects (Preserved Exactly)
 
-1. **IntelliGrid – EV Charging Orchestration Platform**
-2. **Airport Operations Management System**
-3. **Integrated Cargo System**
-4. **Smart Traffic Signal Management System**
-5. **Driver Drowsiness Detection System**
-6. **NetColor**
+1. **001 — IntelliGrid**: EV Charging Orchestration Platform.
+2. **002 — Integrated Cargo System**: Intelligent Cargo Loading & Route Planning.
+3. **003 — Airport Operations Management System**: Full-Stack Airport Operations & Database Management.
+4. **004 — NetColor**: Graph Coloring & Algorithmic Problem Solving.
+5. **005 — Smart Traffic Signal Management System**: Computer Vision-Based Traffic Management using YOLOv8.
+6. **006 — Driver Drowsiness Detection System**: Real-Time Driver Monitoring using OpenCV and MediaPipe.
+
+## Creative Direction & Visual Identity
+
+- **Palette**: Primary paper `#F3E8CE`, secondary paper `#E8D9B8`, ink black `#171717`, spider red `#C62828`, classic blue `#145A9C`, comic yellow `#F4C542`, crisp white `#FFFFFF`.
+- **Textures**: CSS-generated vintage printed-paper grain, subtle irregularities, fine Ben-Day dots, and halftone patterns that never impair readability.
+- **Typography**: `Bangers` (comic display & sparing sound effects), `Archivo Black` (oversized section headings), `Inter Variable` (body & technical information), and `Special Elite` (occasional editorial annotations), alongside existing self-hosted fonts where appropriate.
+- **Comic Language**: Thick black panel borders, uneven/slightly rotated overlapping frames, offset hard ink shadows, speech/thought bubbles, caption boxes, original hand-drawn spider-web SVGs, and sparing sound effects (`THWIP!`, `BAM!`, `WHOOSH!`, `ZAP!`) — strictly original artwork without copyrighted Marvel characters, pages, or logos.
 
 ## Content Integrity Policy (Strict)
 
-- Use realistic placeholder copy only where specific details are not yet supplied.
-- **Never** invent achievements, metrics, user counts, awards, employers, or fabricated experience.
-- Keep all project and bio data isolated in dedicated `src/data/` modules, cleanly separated from presentation components.
-
-## Design Direction
-
-- **Hybrid Aesthetic**: Primarily warm cream/off-white (`#F7F4EF`) paired with occasional deep charcoal (`#1C1A17`) editorial contrast sections.
-- **Typography**: Expressive editorial serif display (`Newsreader`), clean neutral sans-serif (`Inter`), and restrained monospace (`JetBrains Mono`) for indices and technical metadata.
-- **Layouts**: Pinterest-inspired asymmetric masonry project showcase, generous whitespace, and curated grid proportions.
-- **Palette**: Warm off-white surfaces with muted earthy accents (terracotta `#B35C44`, sage `#6E7F6B`, ochre `#C49A6C`).
-- **Motion & 3D**: Subtle, purpose-driven animations adhering to Emil Kowalski's design-engineering discipline (`transform`/`opacity`/`clip-path` only, interruptible springs, `prefers-reduced-motion` support) plus a lightweight, lazy-loaded Three.js/R3F hero experience with mobile and WebGL fallbacks.
+- Never fabricate achievements, work experience, internships, employers, project metrics, results, technical proficiency bars, social links, or personal photographs.
+- Keep all copy and project data in `src/data/` cleanly separated from presentation components, with explicit placeholders for pending content.
 
 ## Engineering & Governance
 
-- **Planning**: GSD (`.planning/` project memory, UI specs, tracer-first phase plans, verification).
-- **Discipline**: Gravitas (scoped task contracts, evidence-backed verification gates, lint + test + build at every phase).
-- **Stack**: React 19 + Vite 8 + Tailwind CSS v4 (`@tailwindcss/vite`) in JavaScript/JSX (`eslint.config.js` flat config).
+- Preserve React component architecture, hooks, utilities, `ProjectDrawer` accessibility, `ContactSection` clipboard/Sonner flows, `SiteFooter` live local time & Lenis scroll-to-top, Vitest suite, and Gravitas contracts.
+- Do not reintroduce the unused 3D Hero canvas.

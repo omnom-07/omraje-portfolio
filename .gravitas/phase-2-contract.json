@@ -1,0 +1,33 @@
+{
+  "mode": "implement",
+  "phase": "2",
+  "objective": "Implement asymmetric 7/5 editorial hero section with lazy-loaded React Three Fiber + Drei sculptural 3D scene, cursor responsiveness, Motion entrance choreography, and mobile/WebGL/reduced-motion fallbacks",
+  "acceptance_criteria": [
+    "HeroSection renders asymmetric 7/5 layout on warm cream surface with editorial typography and muted earthy accents",
+    "HeroScene is lazy-loaded via React.lazy and wrapped in ErrorBoundary + Suspense",
+    "Production build emits Three.js/R3F in a separate lazy chunk (three-vendor) outside the synchronous entry chunk",
+    "SculpturalMesh updates rotation via mutable pointerRef and THREE.MathUtils.damp with zero React setState inside useFrame",
+    "Mobile viewports, missing WebGL, ErrorBoundary errors, and prefers-reduced-motion gracefully render HeroVisualFallback",
+    "Placeholder content uses zero fabricated personal metrics, achievements, or employers",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not build the Phase 3 Pinterest masonry gallery or Case Study drawer",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "medium",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "vite.config.js",
+    "src/data/portfolio.js",
+    "src/hooks/useMediaCapabilities.js",
+    "src/components/ui/ErrorBoundary.jsx",
+    "src/components/canvas/",
+    "src/components/sections/HeroSection.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

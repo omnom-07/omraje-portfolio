@@ -1,0 +1,31 @@
+{
+  "mode": "implement",
+  "phase": "4",
+  "objective": "Implement structured about/capabilities/experiments data, asymmetric charcoal About section with GSAP scroll parallax, 6-category Capabilities ledger without progress bars, and compact Experiments strip",
+  "acceptance_criteria": [
+    "src/data/capabilities.js stores personal bio, athletics background, 6 capability categories, and creative experiments separately from presentation components",
+    "Bio includes verified VIT Pune AIML student, software engineering/AI-ML/practical apps interest, district-level hockey player & former school team captain, and zonal-level football player with zero invented experience or proficiency levels",
+    "Capabilities organize cleanly into Programming, Frontend, Backend, AI/ML, Databases, and Tools with zero progress bars or icon clutter",
+    "AboutSection uses asymmetric 5/7 portrait layout with restrained GSAP ScrollTrigger motion and prefers-reduced-motion bypass",
+    "ExperimentsStrip renders compact creative studies on warm oat surface",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not implement Phase 5 Contact interactions or Colophon timestamp yet",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/data/capabilities.js",
+    "src/components/sections/AboutPortraitPlate.jsx",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/components/sections/ExperimentsStrip.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

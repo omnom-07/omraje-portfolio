@@ -1,0 +1,118 @@
+@theme {
+  /* Vintage Spider-Man comic-book palette */
+  --color-paper: #F3E8CE;
+  --color-paper-dark: #E8D9B8;
+  --color-spider-red: #C62828;
+  --color-classic-blue: #145A9C;
+  --color-comic-yellow: #F4C542;
+  --color-ink: #171717;
+  --color-ink-soft: #26231F;
+  --color-white: #FFFFFF;
+
+  /* Backwards-compatible surface & accent aliases */
+  --color-canvas: #F3E8CE;
+  --color-surface: #E8D9B8;
+  --color-surface-elevated: #FFFFFF;
+  --color-charcoal: #171717;
+  --color-charcoal-elevated: #23211E;
+
+  --color-ink-muted: #3A352D;
+  --color-ink-subtle: #4D463B;
+  --color-ink-inverse: #F3E8CE;
+  --color-ink-inverse-muted: #D8CCB2;
+
+  --color-terracotta: #C62828;
+  --color-terracotta-soft: #E05252;
+  --color-sage: #145A9C;
+  --color-sage-soft: #4F8FCC;
+  --color-ochre: #F4C542;
+
+  /* Comic & editorial borders */
+  --color-hairline: rgba(23, 23, 23, 0.22);
+  --color-hairline-strong: rgba(23, 23, 23, 0.85);
+  --color-hairline-inverse: rgba(243, 232, 206, 0.24);
+
+  /* Typography */
+  --font-comic: 'Bangers', Impact, Haettenschweiler, sans-serif;
+  --font-display: 'Archivo Black', Impact, 'Arial Black', sans-serif;
+  --font-annotation: 'Special Elite', 'Courier New', Courier, monospace;
+  --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+
+  /* Editorial & comic display scales */
+  --text-display-xl: clamp(3.25rem, 9.6vw, 8.75rem);
+  --text-display-lg: clamp(2.25rem, 5.2vw, 4.75rem);
+  --text-statement: clamp(1.35rem, 2.4vw, 2.15rem);
+
+  /* Radii (crisp comic panel corners) */
+  --radius-editorial: 0.125rem;
+  --radius-card: 0.125rem;
+  --radius-pill: 9999px;
+
+  /* Timing curves (Emil Kowalski design engineering tokens) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  --surface-bg: var(--color-paper);
+  --surface-ink: var(--color-ink);
+  --surface-ink-muted: var(--color-ink-muted);
+  --surface-ink-subtle: var(--color-ink-subtle);
+  --surface-border: var(--color-ink);
+  --surface-border-strong: var(--color-ink);
+  --surface-glass: rgba(243, 232, 206, 0.92);
+  --surface-glass-border: rgba(23, 23, 23, 0.9);
+  --accent-primary: var(--color-spider-red);
+  --accent-secondary: var(--color-classic-blue);
+  --accent-warm: var(--color-comic-yellow);
+}
+
+[data-surface='cream'],
+[data-surface='paper'] {
+  --surface-bg: var(--color-paper);
+  --surface-ink: var(--color-ink);
+  --surface-ink-muted: var(--color-ink-muted);
+  --surface-ink-subtle: var(--color-ink-subtle);
+  --surface-border: rgba(23, 23, 23, 0.24);
+  --surface-border-strong: var(--color-ink);
+  --accent-primary: var(--color-spider-red);
+  --accent-secondary: var(--color-classic-blue);
+}
+
+[data-surface='oat'],
+[data-surface='paper-dark'] {
+  --surface-bg: var(--color-paper-dark);
+  --surface-ink: var(--color-ink);
+  --surface-ink-muted: var(--color-ink-muted);
+  --surface-ink-subtle: var(--color-ink-subtle);
+  --surface-border: rgba(23, 23, 23, 0.28);
+  --surface-border-strong: var(--color-ink);
+  --accent-primary: var(--color-spider-red);
+  --accent-secondary: var(--color-classic-blue);
+}
+
+[data-surface='white'] {
+  --surface-bg: var(--color-white);
+  --surface-ink: var(--color-ink);
+  --surface-ink-muted: var(--color-ink-muted);
+  --surface-ink-subtle: var(--color-ink-subtle);
+  --surface-border: rgba(23, 23, 23, 0.22);
+  --surface-border-strong: var(--color-ink);
+  --accent-primary: var(--color-spider-red);
+  --accent-secondary: var(--color-classic-blue);
+}
+
+[data-surface='charcoal'],
+[data-surface='ink'] {
+  --surface-bg: var(--color-ink);
+  --surface-ink: var(--color-paper);
+  --surface-ink-muted: var(--color-ink-inverse-muted);
+  --surface-ink-subtle: #C2B59B;
+  --surface-border: var(--color-hairline-inverse);
+  --surface-border-strong: var(--color-paper);
+  --accent-primary: var(--color-comic-yellow);
+  --accent-secondary: var(--color-sage-soft);
+}

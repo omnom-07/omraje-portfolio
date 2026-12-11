@@ -1,0 +1,34 @@
+{
+  "mode": "implement",
+  "stage": "2",
+  "objective": "Install self-hosted comic fonts (Bangers, Archivo Black, Special Elite), implement vintage comic design tokens and CSS paper/Ben-Day textures, and create reusable comic primitives",
+  "acceptance_criteria": [
+    "Self-hosted Bangers, Archivo Black, and Special Elite font packages installed and imported cleanly",
+    "tokens.css, motion.css, and index.css implement the #F3E8CE/#E8D9B8/#171717/#C62828/#145A9C/#F4C542/#FFFFFF vintage palette and CSS paper/halftone utilities",
+    "Reusable ComicPanel, CaptionBox, SpeechBubble, SoundEffectBadge, and SpiderWebGraphic components built and tested",
+    "Zero transition: all, prefers-reduced-motion preserved",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass"
+  ],
+  "non_goals": [
+    "Do not redesign Hero/Header/Main sections yet (Stages 3-4)",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "package.json",
+    "package-lock.json",
+    "index.html",
+    "src/index.css",
+    "src/styles/",
+    "src/components/ui/ComicPanel.jsx",
+    "src/components/ui/CaptionBox.jsx",
+    "src/components/ui/SpeechBubble.jsx",
+    "src/components/ui/SoundEffectBadge.jsx",
+    "src/components/ui/SpiderWebGraphic.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

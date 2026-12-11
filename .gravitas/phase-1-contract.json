@@ -1,0 +1,36 @@
+{
+  "mode": "implement",
+  "phase": "1",
+  "objective": "Implement Tailwind CSS v4 editorial design tokens, typography, motion CSS rules, Lenis+GSAP smooth scroll provider, editorial shell, and reusable UI primitives",
+  "acceptance_criteria": [
+    "Tailwind CSS v4 @theme tokens define warm cream, deep charcoal, earthy accents, fluid editorial typography, and custom easing curves",
+    "Self-hosted Newsreader, Inter, and JetBrains Mono variable fonts are imported cleanly",
+    "No transition: all or ungated hover motion in Phase 1 styles",
+    "prefers-reduced-motion disables Lenis smooth scrolling and suppresses transform animations",
+    "SiteHeader, EditorialGrid, SurfaceBand, SiteFooter, Button, and Tag render with accessible landmarks",
+    "Placeholder identity data lives in src/data/portfolio.js with zero fabricated achievements or metrics",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not build the Three.js hero canvas (Phase 2)",
+    "Do not build the Pinterest masonry gallery or Case Study drawer (Phase 3)",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "index.html",
+    "src/index.css",
+    "src/main.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx",
+    "src/styles/",
+    "src/data/",
+    "src/hooks/",
+    "src/components/layout/",
+    "src/components/ui/"
+  ],
+  "verification": "suite"
+}

@@ -1,29 +1,21 @@
-# Requirements — Milestone v1.0
+# Requirements — Milestone v2.0 (THE AMAZING OM.)
 
-## Identity & Content (`CONT`)
+## Identity & Content Integrity (`CONT`)
 
-- **CONT-01**: Feature all six specified projects: *IntelliGrid – EV Charging Orchestration Platform*, *Airport Operations Management System*, *Integrated Cargo System*, *Smart Traffic Signal Management System*, *Driver Drowsiness Detection System*, and *NetColor*.
-- **CONT-02**: Keep all portfolio identity, bio, capability, and project records in `src/data/` separate from presentation components.
-- **CONT-03**: Zero fabricated metrics, achievements, or experience; clearly mark any placeholder descriptions pending author copy.
+- **CONT-01**: Present Omraje Dawale's verified profile (AIML undergraduate at VIT Pune; software engineering, AI/ML, backend development, practical applications; district-level hockey player & former school team captain; zonal-level football player; interests in motorsport, music, and Spider-Man).
+- **CONT-02**: Preserve the exact six projects (`001` IntelliGrid, `002` Integrated Cargo System, `003` Airport Operations Management System, `004` NetColor, `005` Smart Traffic Signal Management System, `006` Driver Drowsiness Detection System) and all 8 `ProjectDrawer` sections.
+- **CONT-03**: Zero fabricated metrics, achievements, employers, links, screenshots, or proficiency percentages. Keep all data in `src/data/` separate from presentation components.
 
-## Design & Layout (`DSGN`)
+## Comic Design System (`DSGN`)
 
-- **DSGN-01**: Hybrid warm cream/off-white (`#F7F4EF`) primary surfaces with intentional deep charcoal (`#1C1A17`) editorial contrast band(s).
-- **DSGN-02**: Editorial typography pairing (`Newsreader` display serif, `Inter` body/UI sans, `JetBrains Mono` metadata) with optical sizing and size-specific tracking/leading.
-- **DSGN-03**: Pinterest-inspired asymmetric variable-aspect masonry grid for the project showcase with generous whitespace and explicit `aspect-ratio` containers (zero CLS).
-- **DSGN-04**: Muted earthy accent palette (terracotta `#B35C44`, sage `#6E7F6B`, ochre `#C49A6C`) while preserving WCAG AA text contrast.
-- **DSGN-05**: Responsive layouts across mobile (`<640px`), tablet (`640px–1023px`), and desktop (`>=1024px`).
+- **DSGN-01**: Enforce the vintage comic palette (`#F3E8CE`, `#E8D9B8`, `#171717`, `#C62828`, `#145A9C`, `#F4C542`, `#FFFFFF`) with verified WCAG AA contrast and CSS paper-grain / Ben-Day halftone textures.
+- **DSGN-02**: Typography system using `Bangers`, `Archivo Black`, `Inter Variable`, and `Special Elite` with clear hierarchy between expressive display and readable technical body text.
+- **DSGN-03**: Reusable comic primitives: thick black panel borders, offset ink shadows, caption boxes, speech/thought bubbles, original SVG spider webs, and sparing sound effects (`THWIP!`, `BAM!`, `WHOOSH!`, `ZAP!`).
+- **DSGN-04**: Complete vintage comic-book experience across Hero Cover (`THE AMAZING OM!`), Navigation (`OM.` + `HOME / ORIGIN / WORK / MY WEB / BEYOND / CONTACT`), Origin Story (`CHAPTER 01`), The Inventions (`CHAPTER 02`), The Web (`CHAPTER 03` interconnected web composition without proficiency bars), Philosophy Manifesto, Outside the Suit (`CHAPTER 04` scrapbook collage for Hockey, Football, Motorsport, Music, Spider-Man), Final Chapter Contact, and Footer.
+- **DSGN-05**: Recompose comic panels cleanly across `1440×900`, `1024×768`, `768×1024`, and `375×812` with zero horizontal overflow.
 
-## Motion & 3D (`MOTN`)
+## Motion, Accessibility & Engineering (`MOTN` / `ENGR`)
 
-- **MOTN-01**: Follow Emil Kowalski's animation rules: animate only `transform`, `opacity`, `clip-path`, and light `filter: blur(<20px)`; never use `transition: all` or `scale(0)` entrances.
-- **MOTN-02**: Pressable controls include `:active { transform: scale(0.97) }`; hover effects are gated behind `@media (hover: hover) and (pointer: fine)`.
-- **MOTN-03**: Support `prefers-reduced-motion: reduce` globally across CSS, Motion (`MotionConfig reducedMotion="user"`), GSAP, Lenis, and R3F.
-- **MOTN-04**: Interactive 3D Three.js / R3F / Drei hero element must be lightweight, lazy-loaded via `React.lazy`, wrapped in an `ErrorBoundary`, cap `dpr` at `[1, 2]`, and provide graceful mobile and non-WebGL fallbacks.
-
-## Engineering & Performance (`ENGR`)
-
-- **ENGR-01**: Preserve existing Tailwind CSS v4 (`@tailwindcss/vite`) and Gravitas configuration (`.agents/skills/gravitas`, `skills-lock.json`).
-- **ENGR-02**: Avoid duplicate or redundant dependencies; reuse installed libraries (`motion`, `gsap`, `lenis`, `three`, `@react-three/fiber`, `@react-three/drei`, `lucide-react`).
-- **ENGR-03**: Separate Three.js/R3F, GSAP, and Motion vendor bundles via Vite `manualChunks`.
-- **ENGR-04**: Every phase must pass `npm run lint` (0 warnings), `npm test` (`vitest run`), and `npm run build` before advancing.
+- **MOTN-01**: Use existing `Motion`, `GSAP`, and `Lenis` infrastructure for transform/opacity/clip-path animations (`prefers-reduced-motion`, `prefers-reduced-transparency`, fine-pointer hover gating). Never use `transition: all`.
+- **ENGR-01**: Preserve existing hooks, `ProjectDrawer` focus trap / Escape / scroll-lock, `ContactSection` clipboard fallback + `Sonner`, `SiteFooter` live local time + scroll-to-top, and SEO metadata.
+- **ENGR-02**: Preserve Tailwind CSS v4, Gravitas (`.agents/skills/gravitas`), and Vitest verification gates (`npm run lint`, `npm test`, `npm run build`, `run-checks.sh`, and live browser checks) at every stage.

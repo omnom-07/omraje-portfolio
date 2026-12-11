@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment, credentials, and local deployment config
+.env
+.env.*
+!.env.example
+.vercel
+*.pem
+*.key

@@ -1,0 +1,36 @@
+{
+  "stage": "Stage 4: Main Comic Sections & Data Integrity",
+  "objective": "Transform Origin Story (#origin), Selected Work (#work + ProjectCard + CategoryFilter + ProjectDrawer), My Web (#web interactive SVG technology web), Engineering Philosophy manifesto, Beyond the Mask (#beyond scrapbook collage), Contact (#contact), and SiteFooter into authentic vintage comic-book chapters while preserving all verified projects, accessibility, focus management, clipboard flows, and reduced-motion support.",
+  "allowed_write_scope": [
+    ".planning/ROADMAP.md",
+    ".planning/STATE.md",
+    ".gravitas/stage-4-contract.json",
+    "src/data/capabilities.js",
+    "src/data/projects.js",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/AboutPortraitPlate.jsx",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/components/sections/WorkMasonrySection.jsx",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/sections/ProjectVisualPlate.jsx",
+    "src/components/sections/PhilosophySection.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/components/sections/ContactSection.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/components/layout/SiteFooter.jsx",
+    "src/components/ui/CategoryFilter.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

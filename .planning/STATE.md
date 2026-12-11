@@ -1,16 +1,15 @@
 # Project State
 
 ## Current Position
-- **Milestone**: v1.0 — Personal Developer Portfolio
-- **Active Phase**: Phase 0 — Governance, VCS & Tooling Baseline
-- **Status**: Executing Phase 0 setup & dependency verification
+- **Milestone**: v2.0 — THE AMAZING OM. (Vintage Comic-Book Portfolio)
+- **Active Stage**: Stages 1–7 Complete
+- **Status**: Full vintage Spider-Man comic-book portfolio redesign verified cleanly across lint, 35/35 Vitest tests, production build, Gravitas checks, and multi-viewport live browser testing
 
 ## Locked Decisions
-1. Use user's 6 real projects (IntelliGrid, Airport Operations Management System, Integrated Cargo System, Smart Traffic Signal Management System, Driver Drowsiness Detection System, NetColor); never invent achievements/metrics/experience.
-2. Hybrid aesthetic: warm cream/off-white primary canvas + occasional deep charcoal sections + editorial serif/sans/mono typography + Pinterest-inspired asymmetric layouts + muted earthy accents.
-3. Performance & fallback first: lazy-load Three.js/R3F hero, keep 3D lightweight, provide mobile & WebGL fallbacks, respect `prefers-reduced-motion`, avoid unnecessary animations.
-4. Preserve Tailwind CSS v4 (`@tailwindcss/vite`) and Gravitas (`.agents/skills/gravitas`).
-5. Separate `src/data/` from presentation components; run lint, tests, and build at every phase.
+1. Visual direction: 1960s–1980s vintage Spider-Man comic-book aesthetic (`#F3E8CE`, `#E8D9B8`, `#171717`, `#C62828`, `#145A9C`, `#F4C542`, `#FFFFFF`), paper grain, Ben-Day halftone dots, thick black comic borders, offset shadows, speech bubbles, caption boxes, original hand-drawn spider webs, and sparing sound effects.
+2. Identity: Omraje Dawale — VIT Pune AIML undergraduate, software engineering / AI & ML / backend / practical apps, district-level hockey player & former school team captain, zonal-level football player, interests in motorsport, music, and Spider-Man.
+3. Exact 6 projects preserved (`001` IntelliGrid through `006` Driver Drowsiness Detection System) with zero fabricated metrics, achievements, links, or screenshots.
+4. Preserve existing React 19 + Vite 8 + Tailwind v4 + Motion + GSAP + Lenis + Base UI + Sonner + Vitest + Gravitas architecture (do not reintroduce 3D Hero canvas).
 
 ## Next Action
-Complete Phase 0 verification gates (`npm run lint`, `npm test`, `npm run build`, Gravitas `run-checks.sh`) and pause for user review before Phase 1.
+Ready for personal portrait photography, project screenshots, and social/GitHub URL replacement inside `src/data/`.

@@ -1,0 +1,27 @@
+{
+  "stage": "IntelliGrid Complete Case Study Integration",
+  "objective": "Replace all editable placeholders on IntelliGrid (001) in src/data/projects.js and support structured paragraphs/modules, grouped tech stack chips, verified/target distinction stats, accuracy scope notes, and clickable Live Demo link inside ProjectDrawer without changing visual identity or unrelated projects.",
+  "allowed_write_scope": [
+    ".gravitas/stage-intelligrid-case-study-contract.json",
+    "src/data/projects.js",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/components/sections/CapabilitiesLedger.jsx",
+    "src/components/sections/ContactSection.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

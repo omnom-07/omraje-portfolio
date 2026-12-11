@@ -1,0 +1,27 @@
+{
+  "stage": "Portfolio Personalisation: IntelliGrid Screenshots & Beyond Photo Showcase",
+  "objective": "Integrate real IntelliGrid homepage and My EV dashboard screenshots into Work/ProjectDrawer and integrate Hockey, Football, Music, and oriented Formula 1 photographs into a balanced 4-panel Beyond section without altering unrelated sections or existing Hero/Origin portraits.",
+  "allowed_write_scope": [
+    "public/assets/**",
+    ".gravitas/stage-personalisation-showcase-contract.json",
+    "src/data/projects.js",
+    "src/data/capabilities.js",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/components/sections/BeyondSection.jsx",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutPortraitPlate.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

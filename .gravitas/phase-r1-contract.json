@@ -1,0 +1,34 @@
+{
+  "mode": "implement",
+  "phase": "R1",
+  "objective": "Implement Phase R1 redesign foundation: update GSD roadmap/state, add oversized editorial display tokens, populate OMRAJE DAWALE identity/philosophy/music/project layout data, and build EditorialHeading and CrosshairReticle primitives",
+  "acceptance_criteria": [
+    "GSD ROADMAP.md and STATE.md record Milestone v1.1 Phases R1-R4 with approved adjustments",
+    "tokens.css and index.css define oversized editorial display classes while preserving warm cream, charcoal, earthy accents, and WCAG AA contrast",
+    "portfolio.js holds OMRAJE DAWALE identity, Computer Science Student | AI & ML | Software Development subtitle, and Home/Work/About/Contact navigation",
+    "projects.js uses 001-006 numbering and asymmetric editorial layout metadata for all 6 real projects",
+    "capabilities.js includes PHILOSOPHY_DATA (Curiosity, Experimentation, Systems Thinking, Continuous Improvement) and music alongside football and hockey in ABOUT_DATA",
+    "EditorialHeading preserves screen-reader text via sr-only + aria-hidden visual spans, and CrosshairReticle is subtle and aria-hidden",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not modify HeroSection, SiteHeader, WorkMasonrySection, AboutSection, ContactSection, or SiteFooter in Phase R1 (reserved for Phases R2-R4)",
+    "Do not delete existing components or rewrite the application",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/styles/tokens.css",
+    "src/index.css",
+    "src/data/portfolio.js",
+    "src/data/projects.js",
+    "src/data/capabilities.js",
+    "src/components/ui/EditorialHeading.jsx",
+    "src/components/ui/CrosshairReticle.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

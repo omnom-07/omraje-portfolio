@@ -1,0 +1,33 @@
+{
+  "mode": "implement",
+  "phase": "3",
+  "objective": "Implement structured projects data for the 6 real projects, category filter tabs, clip-path RevealImage, Pinterest-inspired asymmetric masonry gallery, and accessible Case Study Drawer",
+  "acceptance_criteria": [
+    "src/data/projects.js contains all 6 exact projects with zero fabricated metrics, achievements, or screenshots",
+    "WorkMasonrySection renders responsive asymmetric staggered columns with explicit aspect ratios",
+    "CategoryFilter uses @base-ui/react/tabs and filters cards interactively and via keyboard",
+    "RevealImage reveals imagery smoothly with clip-path and respects prefers-reduced-motion",
+    "ProjectDrawer uses @base-ui/react/dialog with Escape dismissal, backdrop close, Lenis scroll lock, and full case study sections",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass after final edit"
+  ],
+  "non_goals": [
+    "Do not implement Phase 4 About/Capabilities section or Phase 5 Contact interactions yet",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "medium",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/data/projects.js",
+    "src/components/ui/RevealImage.jsx",
+    "src/components/ui/CategoryFilter.jsx",
+    "src/components/sections/ProjectVisualPlate.jsx",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/sections/WorkMasonrySection.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/App.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

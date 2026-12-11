@@ -1,0 +1,21 @@
+{
+  "mode": "implement",
+  "stage": "1",
+  "objective": "Audit existing repository, .planning, .gravitas, and skills; update planning documents for Milestone v2.0 (THE AMAZING OM.) and establish Stage 1/2 contracts",
+  "acceptance_criteria": [
+    "Existing .planning/, .gravitas/, .agents/skills/gravitas/, and src/ inspected",
+    "PROJECT.md, REQUIREMENTS.md, ROADMAP.md, and STATE.md updated to Milestone v2.0 comic direction",
+    "Zero fabricated content or removed core infrastructure"
+  ],
+  "non_goals": [
+    "Do not modify .agents/skills/gravitas or skills-lock.json",
+    "Do not delete existing components unnecessarily"
+  ],
+  "risk": "low",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/"
+  ],
+  "verification": "targeted"
+}

@@ -1,0 +1,173 @@
+/* Composite-only interaction helpers (transform, opacity, clip-path) */
+
+.tactile-press {
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    opacity 180ms ease;
+}
+
+.tactile-press:active {
+  transform: scale(0.97);
+}
+
+.editorial-link {
+  position: relative;
+  transition: color 180ms ease, opacity 180ms ease;
+}
+
+.editorial-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.15em;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 220ms var(--ease-out);
+}
+
+/* Vintage comic borders, offset hard shadows & printed textures */
+
+.comic-border {
+  border: 3px solid var(--color-ink);
+}
+
+.comic-border-thin {
+  border: 2px solid var(--color-ink);
+}
+
+.comic-shadow {
+  box-shadow: 6px 6px 0 0 var(--color-ink);
+}
+
+.comic-shadow-sm {
+  box-shadow: 4px 4px 0 0 var(--color-ink);
+}
+
+.comic-shadow-red {
+  box-shadow: 6px 6px 0 0 var(--color-spider-red);
+}
+
+.comic-shadow-blue {
+  box-shadow: 6px 6px 0 0 var(--color-classic-blue);
+}
+
+.comic-shadow-yellow {
+  box-shadow: 5px 5px 0 0 var(--color-comic-yellow);
+}
+
+.comic-paper-texture {
+  background-image:
+    radial-gradient(rgba(23, 23, 23, 0.045) 0.75px, transparent 0.75px),
+    repeating-linear-gradient(
+      90deg,
+      rgba(23, 23, 23, 0.015) 0,
+      rgba(23, 23, 23, 0.015) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+  background-size: 10px 10px, 100% 100%;
+}
+
+.comic-halftone {
+  background-image: radial-gradient(rgba(23, 23, 23, 0.095) 1.15px, transparent 1.15px);
+  background-size: 8px 8px;
+}
+
+.comic-benday-red {
+  background-image: radial-gradient(rgba(198, 40, 40, 0.14) 1.3px, transparent 1.3px);
+  background-size: 9px 9px;
+}
+
+.comic-benday-blue {
+  background-image: radial-gradient(rgba(20, 90, 156, 0.14) 1.3px, transparent 1.3px);
+  background-size: 9px 9px;
+}
+
+.comic-sfx-outline {
+  text-shadow:
+    -2px -2px 0 var(--color-ink),
+    2px -2px 0 var(--color-ink),
+    -2px 2px 0 var(--color-ink),
+    2px 2px 0 var(--color-ink),
+    4px 4px 0 var(--color-ink);
+}
+
+.comic-panel-interactive {
+  transition: transform 200ms var(--ease-out);
+  transform: rotate(var(--panel-tilt, 0deg));
+}
+
+.comic-panel-interactive:active {
+  transform: translate(2px, 2px) rotate(var(--panel-tilt, 0deg)) scale(0.985);
+}
+
+@media (min-width: 768px) {
+  .comic-tilt-left {
+    --panel-tilt: -1.1deg;
+    transform: rotate(var(--panel-tilt));
+  }
+
+  .comic-tilt-right {
+    --panel-tilt: 1.1deg;
+    transform: rotate(var(--panel-tilt));
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .editorial-link:hover::after {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+
+  .nav-group:has(a:hover) a:not(:hover) {
+    opacity: 0.48;
+  }
+
+  .hover-lift {
+    transition: transform 220ms var(--ease-out);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+  }
+
+  .comic-panel-interactive:hover {
+    transform: translate(-2px, -2px) rotate(var(--panel-tilt, 0deg));
+  }
+}
+
+.glass-header {
+  background-color: var(--surface-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 3px solid var(--surface-glass-border);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-header {
+    background-color: var(--color-paper);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom: 3px solid var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tactile-press,
+  .tactile-press:active,
+  .editorial-link::after,
+  .hover-lift,
+  .hover-lift:hover,
+  .comic-panel-interactive,
+  .comic-panel-interactive:hover,
+  .comic-panel-interactive:active {
+    transform: none;
+    transition-duration: 120ms;
+  }
+}

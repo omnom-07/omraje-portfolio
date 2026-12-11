@@ -1,0 +1,29 @@
+{
+  "mode": "implement",
+  "stage": "3",
+  "objective": "Redesign SiteHeader (OM. + HOME/ORIGIN/WORK/MY WEB/BEYOND/CONTACT) and HeroSection into an interactive 1960s-1980s vintage comic-book cover (THE AMAZING OM!, ISSUE #001, portrait panel, surrounding story panels, spider webs, and CTAs)",
+  "acceptance_criteria": [
+    "SiteHeader displays OM. brand and all 6 navigation items (HOME, ORIGIN, WORK, MY WEB, BEYOND, CONTACT) with mobile responsive drawer/menu",
+    "HeroSection presents authentic vintage comic cover layout with THE AMAZING OM!, ISSUE #001, PORTFOLIO — 2026, OMRAJE DAWALE, SOFTWARE DEVELOPER / AI & ML STUDENT",
+    "Central portrait panel uses overlapping comic frames, optional red ink outline, and unmistakable placeholder notice until real photo is added",
+    "Hero copy includes exact intro and secondary description, EXPLORE MY WORK and MY STORY buttons, and visible scroll indicator",
+    "Zero R3F 3D canvas, zero fabricated achievements, prefers-reduced-motion respected",
+    "npm run lint, npm test, npm run build, and Gravitas run-checks.sh pass"
+  ],
+  "non_goals": [
+    "Do not redesign Chapters 01-04 body sections or Footer yet (Stage 4)",
+    "Do not modify .agents/skills/gravitas or skills-lock.json"
+  ],
+  "risk": "medium",
+  "budget": "compact",
+  "allowed_write_scope": [
+    ".planning/",
+    ".gravitas/",
+    "src/data/portfolio.js",
+    "src/components/ui/Button.jsx",
+    "src/components/layout/SiteHeader.jsx",
+    "src/components/sections/HeroSection.jsx",
+    "src/App.test.jsx"
+  ],
+  "verification": "suite"
+}

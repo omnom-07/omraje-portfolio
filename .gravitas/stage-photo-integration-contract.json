@@ -1,0 +1,26 @@
+{
+  "stage": "Personal Photo Integration: Hero Cutout & Origin Story Portrait",
+  "objective": "Integrate IMG_2995.heic (transparent vintage-comic cutout Hero portrait) and IMG_4731.heic (natural sunset About portrait inside comic-book scrapbook frame) into public/assets and HeroSection/AboutSection while preserving authentic identity, existing functionality, animations, and passing all automated and visual checks.",
+  "allowed_write_scope": [
+    "public/assets/**",
+    ".gravitas/stage-photo-integration-contract.json",
+    "src/data/portfolio.js",
+    "src/data/capabilities.js",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutSection.jsx",
+    "src/components/sections/AboutPortraitPlate.jsx",
+    "src/styles/motion.css",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}

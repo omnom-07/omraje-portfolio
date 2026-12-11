@@ -1,0 +1,29 @@
+{
+  "stage": "Portfolio Refinement: Interactive Card-Stack Project Viewer & Engineering Philosophy",
+  "objective": "Redesign ProjectDrawer into a wide, compact, independently scrollable comic viewer featuring an interactive Motion overlapping-card screenshot stack carousel reusable across all 6 projects, structured case-study placeholders, and update Engineering Philosophy with exact personal headings and descriptions.",
+  "allowed_write_scope": [
+    ".gravitas/stage-refinement-viewer-philosophy-contract.json",
+    "src/data/projects.js",
+    "src/data/capabilities.js",
+    "src/components/overlays/ComicCardStack.jsx",
+    "src/components/overlays/ProjectDrawer.jsx",
+    "src/components/sections/ProjectCard.jsx",
+    "src/components/sections/PhilosophySection.jsx",
+    "src/styles/motion.css",
+    "src/App.test.jsx"
+  ],
+  "forbidden_paths": [
+    ".agents/skills/gravitas",
+    "skills-lock.json",
+    "src/components/canvas",
+    "src/components/sections/HeroSection.jsx",
+    "src/components/sections/AboutPortraitPlate.jsx",
+    "src/components/sections/BeyondSection.jsx"
+  ],
+  "verification": [
+    "npm run lint",
+    "npm test",
+    "npm run build",
+    "bash .agents/skills/gravitas/scripts/run-checks.sh ."
+  ]
+}
