@@ -244,10 +244,10 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
     // Verified 9 screenshots and domain labels across NetColor, Airport Operations, and Integrated Cargo
     expect(screen.getByText('Graph Theory / Network Optimization')).toBeInTheDocument()
     expect(
-      screen.getByText('Full-Stack Development / Database Management Systems'),
+      screen.getByText('Database Management Systems / Full-Stack Development'),
     ).toBeInTheDocument()
     expect(
-      screen.getByText('Data Structures & Algorithms / Logistics Optimization'),
+      screen.getByText('C Programming / Data Structures & Algorithms'),
     ).toBeInTheDocument()
 
     expect(screen.getByAltText(/netcolor landing page/i)).toHaveAttribute(
@@ -276,15 +276,25 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
       '/assets/airport-passenger-hub.jpg',
     )
 
-    expect(screen.getByAltText(/integrated cargo system landing page/i)).toHaveAttribute(
+    expect(
+      screen.getByAltText(/integrated cargo loading and route planning system landing page/i),
+    ).toHaveAttribute(
       'src',
       '/assets/cargo-landing.jpg',
     )
-    expect(screen.getByAltText(/integrated cargo system operations dashboard/i)).toHaveAttribute(
+    expect(
+      screen.getByAltText(
+        /integrated cargo loading and route planning system operations dashboard/i,
+      ),
+    ).toHaveAttribute(
       'src',
       '/assets/cargo-dashboard.jpg',
     )
-    expect(screen.getByAltText(/integrated cargo system optimization interface/i)).toHaveAttribute(
+    expect(
+      screen.getByAltText(
+        /integrated cargo loading and route planning system optimization interface/i,
+      ),
+    ).toHaveAttribute(
       'src',
       '/assets/cargo-optimization.jpg',
     )
@@ -298,7 +308,7 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
 
     await waitFor(() => {
       expect(
-        screen.queryByRole('heading', { name: 'Integrated Cargo System' }),
+        screen.queryByRole('heading', { name: 'Integrated Cargo Loading and Route Planning System' }),
       ).not.toBeInTheDocument()
     })
 
@@ -311,7 +321,9 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
 
     fireEvent.click(screen.getByRole('tab', { name: /all/i }))
     await waitFor(() => {
-      expect(screen.getByRole('heading', { name: 'Integrated Cargo System' })).toBeInTheDocument()
+      expect(
+        screen.getByRole('heading', { name: 'Integrated Cargo Loading and Route Planning System' }),
+      ).toBeInTheDocument()
     })
   })
 
@@ -334,7 +346,7 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
 
     // Integrated Cargo, Airport Operations, and NetColor 3-card cyclic stacks + touch swipe
     for (const projectLabel of [
-      /integrated cargo system screenshot stack/i,
+      /integrated cargo loading and route planning system screenshot stack/i,
       /airport operations management system screenshot stack/i,
       /netcolor screenshot stack/i,
     ]) {
@@ -452,11 +464,76 @@ describe('Phase R3 Editorial Selected Work & Engineering Philosophy', () => {
       expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
     })
 
+    // Integrated Cargo Loading and Route Planning System populated case study verification
+    fireEvent.click(
+      screen.getByRole('button', {
+        name: /^open case study for integrated cargo loading and route planning system$/i,
+      }),
+    )
+    const cargoDialog = await screen.findByRole('dialog')
+    expect(cargoDialog).toBeInTheDocument()
+    expect(cargoDialog).not.toHaveTextContent(/\[Editable placeholder/i)
+    for (const expectedCargo of [
+      '01 — Package Registration',
+      '03 — Truck Selection & Allocation',
+      '05 — Route Generation & Optimization',
+      '06 — Optimized Delivery Route',
+      'Nearest Neighbour',
+      '2-Opt Edge Swaps',
+      'Singly-Linked Lists',
+    ]) {
+      expect(cargoDialog).toHaveTextContent(expectedCargo)
+    }
+    fireEvent.click(screen.getByRole('button', { name: /close case study/i }))
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    })
+
+    // Airport Operations Management System populated DBMS case study verification
+    fireEvent.click(
+      screen.getByRole('button', {
+        name: /^open case study for airport operations management system$/i,
+      }),
+    )
+    const airportDialog = await screen.findByRole('dialog')
+    expect(airportDialog).toBeInTheDocument()
+    expect(airportDialog).not.toHaveTextContent(/\[Editable placeholder/i)
+    for (const expectedAirport of [
+      '02 — System Design & ER Modeling',
+      '04 — MySQL Database Implementation',
+      'SQL (MySQL)',
+      'Stored Procedures',
+      'Triggers',
+      'React 19',
+      'React Router DOM',
+      'Recharts',
+      'JWT Authentication',
+    ]) {
+      expect(airportDialog).toHaveTextContent(expectedAirport)
+    }
+    fireEvent.click(screen.getByRole('button', { name: /close case study/i }))
+    await waitFor(() => {
+      expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    })
+
     // Reusable two-column viewer works across other portfolio projects too
     fireEvent.click(screen.getByRole('button', { name: /^open case study for netcolor$/i }))
     const netColorDialog = await screen.findByRole('dialog')
     expect(netColorDialog).toBeInTheDocument()
     expect(netColorDialog.querySelector('[role="region"][aria-label*="netcolor screenshot stack"i]')).toBeInTheDocument()
+    expect(netColorDialog).not.toHaveTextContent(/\[Editable placeholder/i)
+    for (const expectedNetColor of [
+      '01 — Input & Graph Construction',
+      '02 — Algorithm Execution',
+      '04 — Output & Visualization',
+      'FastAPI',
+      'React 18',
+      'Welsh-Powell',
+      'Backtracking',
+      'SQLite',
+    ]) {
+      expect(netColorDialog).toHaveTextContent(expectedNetColor)
+    }
 
     fireEvent.keyDown(document, { key: 'Escape' })
     await waitFor(() => {

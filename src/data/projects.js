@@ -258,10 +258,10 @@ export const PROJECTS = [
   {
     id: 'integrated-cargo-system',
     index: '002',
-    title: 'Integrated Cargo System',
-    subtitle: 'Intelligent Cargo Loading & Route Planning.',
+    title: 'Integrated Cargo Loading and Route Planning System',
+    subtitle: 'C-Engine Cargo Allocation & Delivery Route Optimization.',
     category: 'Algorithms',
-    domainLabel: 'Data Structures & Algorithms / Logistics Optimization',
+    domainLabel: 'C Programming / Data Structures & Algorithms',
     year: '[Year pending]',
     aspectRatio: '16 / 10',
     editorialLayout: 'feature-right',
@@ -270,7 +270,7 @@ export const PROJECTS = [
     imageSrc: '/assets/cargo-landing.webp',
     fallbackSrc: '/assets/cargo-landing.jpg',
     imageAlt:
-      'Integrated Cargo System landing page featuring FODS C-Engine route topology across Pune, Mumbai, Nashik, Satara, and Kolhapur',
+      'Integrated Cargo Loading and Route Planning System landing page featuring FODS C-Engine route topology across Pune, Mumbai, Nashik, Satara, and Kolhapur',
     gallery: [
       {
         id: 'landing',
@@ -278,7 +278,7 @@ export const PROJECTS = [
         imageSrc: '/assets/cargo-landing.webp',
         fallbackSrc: '/assets/cargo-landing.jpg',
         imageAlt:
-          'Integrated Cargo System landing page featuring FODS C-Engine route topology across Pune, Mumbai, Nashik, Satara, and Kolhapur',
+          'Integrated Cargo Loading and Route Planning System landing page featuring FODS C-Engine route topology across Pune, Mumbai, Nashik, Satara, and Kolhapur',
       },
       {
         id: 'dashboard',
@@ -286,7 +286,7 @@ export const PROJECTS = [
         imageSrc: '/assets/cargo-dashboard.webp',
         fallbackSrc: '/assets/cargo-dashboard.jpg',
         imageAlt:
-          'Integrated Cargo System Operations Dashboard displaying cargo status distribution, fleet overview, and logistics analytics',
+          'Integrated Cargo Loading and Route Planning System Operations Dashboard displaying cargo status distribution, fleet overview, and logistics analytics',
       },
       {
         id: 'optimization',
@@ -294,44 +294,162 @@ export const PROJECTS = [
         imageSrc: '/assets/cargo-optimization.webp',
         fallbackSrc: '/assets/cargo-optimization.jpg',
         imageAlt:
-          'Integrated Cargo System optimization interface comparing truck candidates, knapsack scoring breakdown, and selected packages',
+          'Integrated Cargo Loading and Route Planning System optimization interface comparing truck candidates, knapsack scoring breakdown, and selected packages',
       },
     ],
     stack: [
-      'Binary Knapsack Optimization',
-      'Priority Queue',
-      'Package Prioritization',
-      'Fleet Management',
-      'Graph Representation',
-      "Dijkstra's Shortest Path Algorithm",
-      'Route Planning',
-      'Delivery Management',
+      'C Programming',
+      '0/1 Knapsack',
+      "Dijkstra's Algorithm",
+      'Nearest Neighbour',
+      '2-Opt',
+      'Priority Queues',
+      'Linked Lists',
+      'Adjacency Lists',
     ],
     summary:
-      'An intelligent cargo management and route optimization system that uses fundamental data structures and algorithms to optimize package selection, truck capacity utilization and multi-destination delivery routes.',
+      'An automated cargo loading and route planning system built in C with core data structures and algorithms—combining deadline and urgency prioritization, 0/1 Knapsack truck allocation, Dijkstra shortest paths, and Nearest Neighbour + 2-Opt delivery routing.',
     caseStudy: {
+      tagline:
+        'Built in C with arrays, adjacency lists, priority queues, linked lists, 0/1 Knapsack, Dijkstra, Nearest Neighbour, and 2-Opt.',
       overview:
-        'An intelligent cargo management and route optimization system that uses fundamental data structures and algorithms to optimize package selection, truck capacity utilization and multi-destination delivery routes. [Editable placeholder — add extended project overview here.]',
-      problemStatement:
-        '[Editable placeholder — define the cargo packing constraints, priority scheduling, and route-planning problem addressed.]',
+        'Cargo transportation coordinates package intakes, truck capacity, and delivery paths across road networks. Built in C using fundamental data structures—arrays, adjacency lists, priority queues, and linked lists—for low runtime overhead and predictable memory bounds, the system automates package management, fleet allocation, and route optimization, surfaced alongside web visualization views for topology inspection and dispatch breakdowns.',
+      problemStatement: [
+        'Manual cargo management leads to poor resource utilization and organization, scheduling friction, and delayed dispatches across multi-destination delivery networks.',
+        'Balancing package urgency, deadlines, and cargo categories against finite truck payload volumes often results in underfilled vehicles and inefficient dispatch sequences.',
+      ],
       ourApproach:
-        '[Editable placeholder — describe how binary knapsack allocation, priority queues, and shortest-path routing work together.]',
+        'The workflow organizes cargo allocation and multi-stop vehicle routing into a six-stage C processing pipeline backed by purpose-built memory structures and combinatorial optimization:',
+      approachModules: [
+        {
+          num: '01',
+          name: 'Package Registration',
+          status: 'Data Structs',
+          description:
+            'Record package ID, item details, weight, value, destination, and delivery deadline constraints in memory structs.',
+        },
+        {
+          num: '02',
+          name: 'Priority Calculation',
+          status: 'Prioritization',
+          description:
+            'Compute ranking weights from urgency scores, delivery deadlines, and cargo category flags to order pending shipments.',
+        },
+        {
+          num: '03',
+          name: 'Truck Selection & Allocation',
+          status: '0/1 Knapsack',
+          description:
+            'Score and rank fleet trucks against cargo requirements, then run 0/1 Knapsack to maximize payload value within each truck’s capacity.',
+        },
+        {
+          num: '04',
+          name: 'Package Assignment',
+          status: 'Linked Lists',
+          description:
+            'Bind verified package batches to assigned vehicles while maintaining per-truck manifests in dynamic singly-linked lists.',
+        },
+        {
+          num: '05',
+          name: 'Route Generation & Optimization',
+          status: 'Routing',
+          description:
+            "Compute point-to-point shortest-path baselines with Dijkstra's algorithm, construct initial delivery tours via Nearest Neighbour, and prune travel loops using 2-Opt edge swaps.",
+        },
+        {
+          num: '06',
+          name: 'Optimized Delivery Route',
+          status: 'Dispatch',
+          description:
+            'Output turn-by-turn delivery sequences, total route distance metrics, optimization summaries, and vehicle manifest records.',
+        },
+      ],
       keyFeatures: [
-        'Binary Knapsack Optimization & Package Prioritization across fleet trucks',
-        "Graph Representation & Dijkstra's Shortest Path Algorithm for multi-destination routes",
-        '[Editable placeholder — add additional key feature details here]',
+        'Package Registration & Prioritization — Track package weight, value, destination, urgency scores, deadlines, and category flags using structured records and priority queues.',
+        'Intelligent Truck Scoring & 0/1 Knapsack — Match suitable vehicles to cargo constraints and maximize packed value without exceeding payload capacity.',
+        'Linked-List Manifest Management — Store and traverse dynamic package batches assigned per truck using singly-linked lists.',
+        "Shortest-Path Graph Routing (Dijkstra) — Model city-to-city road networks via adjacency lists to calculate minimum point-to-point transit distances.",
+        'Nearest Neighbour + 2-Opt Optimization — Generate initial multi-stop delivery sequences and iteratively eliminate path crossings via 2-Opt swaps.',
+        'Dispatch Summaries & Visual Inspection — Output turn-by-turn manifests paired with interactive topology, fleet status, and knapsack breakdown screens.',
       ],
       technologyStack: [
-        'Binary Knapsack Optimization',
-        'Priority Queue',
-        "Dijkstra's Shortest Path Algorithm",
-        'Graph Representation',
-        '[Editable placeholder — add implementation stack details]',
+        'C Programming',
+        'Memory Structs',
+        'Arrays',
+        'Adjacency Lists',
+        'Priority Queues',
+        'Singly-Linked Lists',
+        '0/1 Knapsack',
+        "Dijkstra's Algorithm",
+        'Nearest Neighbour Heuristic',
+        '2-Opt Edge Swaps',
+      ],
+      stackGroups: [
+        {
+          label: 'Core Language & Memory',
+          items: ['C Programming', 'Memory Structs', 'Arrays'],
+        },
+        {
+          label: 'Data Structures',
+          items: ['Priority Queues', 'Singly-Linked Lists', 'Adjacency Lists'],
+        },
+        {
+          label: 'Optimization & Graph Algorithms',
+          items: [
+            '0/1 Knapsack',
+            "Dijkstra's Algorithm",
+            'Nearest Neighbour',
+            '2-Opt Edge Swaps',
+          ],
+        },
       ],
       systemArchitecture:
-        '[Editable placeholder — document optimization engine modules, graph structures, and dashboard integration.]',
+        'A modular C processing pipeline separates graph topology, package priority scheduling, knapsack payload allocation, linked-list vehicle manifests, and multi-stage route refinement before surfacing results to the interactive inspection views.',
+      architectureLayers: [
+        {
+          layer: 'Data Structures Layer',
+          details:
+            'C structs hold package metadata (ID, weight, value, destination, deadline), adjacency lists encode road network distances, priority queues rank cargo urgency, and singly-linked lists manage variable per-truck manifests.',
+        },
+        {
+          layer: 'Payload Allocation Engine',
+          details:
+            'Urgency and deadline ranking feeds fleet truck scoring followed by 0/1 Knapsack dynamic programming to maximize value per vehicle within weight bounds.',
+        },
+        {
+          layer: 'Route Optimization Pipeline',
+          details:
+            "Dijkstra's algorithm computes shortest point-to-point road paths, Nearest Neighbour generates initial stop tours, and 2-Opt edge swaps refine the tour to eliminate travel loops before emitting final manifests.",
+        },
+        {
+          layer: 'Showcase Visualization Interface',
+          details:
+            'Interactive views present road network topology, fleet status analytics, candidate truck scoring, knapsack breakdowns, and final turn-by-turn delivery sequences.',
+        },
+      ],
       challengesAndLearnings:
-        '[Editable placeholder — note key engineering challenges and algorithmic takeaways.]',
+        'Implementing full multi-constraint logistics optimization directly in C highlighted practical trade-offs between deterministic memory bounds, knapsack capacity constraints, and multi-stage route quality.',
+      challengeItems: [
+        {
+          title: 'Low Overhead & Predictable Memory Bounds',
+          details:
+            'Combining fixed arrays and adjacency lists for network topology with dynamic singly-linked lists for variable per-truck package batches kept memory footprint controlled and predictable.',
+        },
+        {
+          title: 'Priority vs. Capacity Trade-offs',
+          details:
+            'Sequencing urgency-ranked packages alongside 0/1 Knapsack value maximization required balancing urgent deadlines against optimal truck volume utilization.',
+        },
+        {
+          title: 'Refining Greedy Tours with 2-Opt',
+          details:
+            'Nearest Neighbour provides fast initial delivery ordering on shortest-path distances computed by Dijkstra, while 2-Opt swaps resolve suboptimal overlapping route legs.',
+        },
+      ],
+      accuracyNotes: [
+        'Content reflects the Integrated Cargo Loading and Route Planning System Canva presentation slides (Introduction & Proposed Methodology) and verified repository UI views.',
+        'Problem statement, motivation, and conclusion slides outside the uploaded screenshots were not fabricated.',
+      ],
       links: {
         githubUrl: null,
         liveDemoUrl: null,
@@ -342,9 +460,9 @@ export const PROJECTS = [
     id: 'airport-operations-management-system',
     index: '003',
     title: 'Airport Operations Management System',
-    subtitle: 'Full-Stack Airport Operations & Database Management.',
+    subtitle: 'Centralized DBMS & Full-Stack Airport Operations Platform.',
     category: 'Systems & Operations',
-    domainLabel: 'Full-Stack Development / Database Management Systems',
+    domainLabel: 'Database Management Systems / Full-Stack Development',
     year: '[Year pending]',
     aspectRatio: '16 / 10',
     editorialLayout: 'feature-left',
@@ -381,39 +499,174 @@ export const PROJECTS = [
       },
     ],
     stack: [
-      'Role-Based Dashboards',
-      'Flight Management',
-      'Airport and Gate Management',
-      'Passenger and Ticket Management',
-      'Baggage Tracking',
-      'Crew and Aircraft Management',
-      'MySQL Database Integration',
-      'Backend API Architecture',
+      'React 19',
+      'Node.js',
+      'Express.js',
+      'MySQL',
+      'Tailwind CSS',
+      'JWT Auth',
+      'Recharts',
+      'REST API',
     ],
     summary:
-      'An Airport Operations Management System designed to centralize and manage airport operations, including flights, airlines, aircraft, passengers, tickets, baggage, gates and crew.',
+      'A centralized Database Management System (DBMS) and full-stack web platform organizing airlines, flights, aircraft, airports, gates, crew, passengers, tickets, baggage, and payments through normalized MySQL tables, SQL routines, REST APIs, and role-based access control.',
     caseStudy: {
+      tagline:
+        'ER-driven MySQL relational schema · Views, Stored Procedures, Functions, Cursors & Triggers · Role-based REST API.',
       overview:
-        'An Airport Operations Management System designed to centralize and manage airport operations, including flights, airlines, aircraft, passengers, tickets, baggage, gates and crew. [Editable placeholder — add extended project overview here.]',
-      problemStatement:
-        '[Editable placeholder — describe multi-role airport coordination and relational data integrity challenges.]',
+        'Airport Operations Management System is a database-driven DBMS project built to centralize and streamline airport workflows. It maintains structured, consistent relational records across airlines, flights, aircraft, airports, gates, employees, passengers, tickets, baggage, and payments using MySQL and SQL operations integrated with a multi-role React web interface.',
+      problemStatement: [
+        'Manual airport data management is time-consuming and prone to human errors across high-volume daily flight and passenger workflows.',
+        'Passenger, flight, ticket, gate, and staff records are often scattered across disconnected systems, making fast retrieval, cross-entity updates, and operational coordination inefficient.',
+        'A centralized relational database system is needed to enforce data integrity, maintain consistent relationships across airport entities, and provide role-appropriate operational access.',
+      ],
       ourApproach:
-        '[Editable placeholder — outline how role-based portals and MySQL schema orchestration streamline airport operations.]',
+        'Developed through a six-phase DBMS methodology progressing from domain requirements and Entity-Relationship modeling through normalized MySQL implementation and full-stack integration:',
+      approachModules: [
+        {
+          num: '01',
+          name: 'Requirement Analysis',
+          status: 'Analysis',
+          description:
+            'Identify core airport operations workflows covering passenger management, flight scheduling, ticket booking, payments, baggage handling, crew assignments, and gate control.',
+        },
+        {
+          num: '02',
+          name: 'System Design & ER Modeling',
+          status: 'ER Diagram',
+          description:
+            'Prepare the system architecture and Entity-Relationship diagram mapping entities, composite/derived attributes, weak-entity patterns, ISA employee specialization, and relationship cardinalities.',
+        },
+        {
+          num: '03',
+          name: 'Relational Database Design',
+          status: 'Normalization',
+          description:
+            'Convert the ER model into normalized relational tables enforcing primary keys, foreign keys, and referential integrity constraints.',
+        },
+        {
+          num: '04',
+          name: 'MySQL Database Implementation',
+          status: 'SQL Routines',
+          description:
+            'Build the MySQL database schema alongside views, stored procedures, stored functions, cursors, and triggers for structured operations.',
+        },
+        {
+          num: '05',
+          name: 'Application Development',
+          status: 'REST & RBAC',
+          description:
+            'Develop React 19 interfaces, Node.js and Express.js REST APIs, JSON contracts, JWT authentication, and role-based access control.',
+        },
+        {
+          num: '06',
+          name: 'Integration & Testing',
+          status: 'Verification',
+          description:
+            'Connect the frontend, backend APIs, and MySQL database; test authentication, ticket booking operations, database transactions, and role workflows.',
+        },
+      ],
       keyFeatures: [
-        'Role-Based Dashboards for Control Center, Flight Deck Pilots, and Passengers',
-        'End-to-end Flight, Gate, Ticket, Baggage, Crew, and Aircraft Management',
-        '[Editable placeholder — add additional verified workflow details here]',
+        'Centralized Relational Data Model — Unifies Airlines, Flights, Aircraft, Airports, Gates, Employees, Passengers, Tickets, Baggage, and Payments in MySQL.',
+        'ER Schema & ISA Specialization — Models Airport employment of Employees specialized via ISA into Crew and Ground Staff alongside weak/dependent Gate and Baggage links.',
+        'MySQL Programmable Routines — Uses SQL views, stored procedures, stored functions, cursors, and triggers to support consistent data retrieval and updates.',
+        'Role-Based Multi-Portal Access — Delivers dedicated interfaces verified across the Operations Control Center, Flight Deck Command & Dispatch, and Passenger Flight & Baggage Hub.',
+        'REST API & Visual Telemetry — Connects Node.js/Express.js JSON APIs with React 19, Tailwind CSS, React Router DOM, Recharts analytics, and Lucide React UI components.',
       ],
       technologyStack: [
-        'MySQL Database Integration',
-        'Backend API Architecture',
-        'Role-Based Dashboards',
-        '[Editable placeholder — add frontend / backend framework details]',
+        'React 19',
+        'React DOM',
+        'React Router DOM',
+        'Tailwind CSS',
+        'Recharts',
+        'Lucide React',
+        'HTML5',
+        'CSS3',
+        'Node.js',
+        'Express.js',
+        'MySQL',
+        'REST API',
+        'JSON',
+        'JWT Authentication',
+      ],
+      stackGroups: [
+        {
+          label: 'Frontend',
+          items: [
+            'HTML5',
+            'CSS3',
+            'React 19',
+            'React DOM',
+            'React Router DOM',
+            'Tailwind CSS',
+            'Recharts',
+            'Lucide React',
+          ],
+        },
+        {
+          label: 'Backend & Integrations',
+          items: ['Node.js', 'Express.js', 'REST API', 'JSON', 'JWT Authentication'],
+        },
+        {
+          label: 'Database & SQL Routines',
+          items: [
+            'SQL (MySQL)',
+            'Normalized Tables',
+            'Views',
+            'Stored Procedures',
+            'Stored Functions',
+            'Cursors',
+            'Triggers',
+          ],
+        },
       ],
       systemArchitecture:
-        '[Editable placeholder — document relational MySQL tables, API routes, and role permissions.]',
+        'A three-tier relational web architecture grounded in the Slide 5 Entity-Relationship model connects role-scoped React views to an Express.js REST API backed by normalized MySQL tables and programmable SQL objects.',
+      architectureLayers: [
+        {
+          layer: 'Flight & Airline Core (ER Model)',
+          details:
+            'Airline (Airline_ID, Airline_Name, Country of origin) operates (1:M) Flight (Flight_Number, Departure_Time, Duration), which uses (M:1) Aircraft (Aircraft_ID, Model, Manufacturer, Fuel_Capacity, Seating_capacity).',
+        },
+        {
+          layer: 'Airport, Gate & Staffing (ER Model)',
+          details:
+            'Airport (IATA_Code, ICAO_Code, Airport_Name, City, derived State) connects via Departs from / Arrives at to Flight, owns Gates (Terminal_No, Gate_Number, Boarding Status), and employs (1:M) Employees specialized via ISA into Crew and Ground Staff (Staffed BY M:N on Flight).',
+        },
+        {
+          layer: 'Passenger, Ticketing & Baggage (ER Model)',
+          details:
+            'Passenger (Passport_Number, First_Name/Last_Name, Nationality) books (1:N) Ticket (PNR_Number, Seat_Number, Travelling_Class) linked to Flight and 1:1 Payment (Transaction_ID, Amount, Payment_Date), and checks in (1:N) Baggage (Tag_Number, Category, Weight).',
+        },
+        {
+          layer: 'Backend & Client Stack',
+          details:
+            'Node.js + Express.js REST APIs issue and validate JWT tokens for role-based access control, exchanging JSON payloads with React 19, React Router DOM, Tailwind CSS, Recharts, and Lucide React.',
+        },
+      ],
       challengesAndLearnings:
-        '[Editable placeholder — capture database modeling and full-stack engineering takeaways.]',
+        'Designing and normalizing an end-to-end operational schema alongside multi-role application endpoints surfaced core DBMS modeling and transaction design lessons.',
+      challengeItems: [
+        {
+          title: 'Modeling Complex ER Cardinalities & Subtypes',
+          details:
+            'Translating dual Flight-Airport links (Departs from / Arrives at), weak Gate and Baggage entities, and the Employee ISA hierarchy (Crew vs. Ground Staff) cleanly into normalized foreign-key tables.',
+        },
+        {
+          title: 'Database Logic & Integrity Enforcement',
+          details:
+            'Coordinating views, stored procedures, stored functions, cursors, and triggers alongside Express.js API handlers so booking, payment, and gate records stay synchronized.',
+        },
+        {
+          title: 'Documented Future Scope (SY_B6_AOMS Slide 7)',
+          details:
+            'Planned extensions noted in the presentation include real-time flight tracking and status updates, passenger online check-in/self-service features, and analytics/AI-based predictions for delays and resource planning.',
+        },
+      ],
+      accuracyNotes: [
+        'Content reflects the SY_B6_AOMS DBMS presentation (Problem Statement, Methodology, Slide 5 ER Diagram, Stack, and Future Scope) and verified portal screenshots.',
+        'Database routines (tables, views, stored procedures, stored functions, cursors, triggers) and planned future scope reflect the documented project scope without invented metrics.',
+      ],
       links: {
         githubUrl: null,
         liveDemoUrl: null,
@@ -424,7 +677,7 @@ export const PROJECTS = [
     id: 'netcolor',
     index: '004',
     title: 'NetColor',
-    subtitle: 'Graph Coloring & Algorithmic Problem Solving.',
+    subtitle: 'Graph-Based Tower & Network Frequency Allocation Simulator.',
     category: 'Algorithms',
     domainLabel: 'Graph Theory / Network Optimization',
     year: '[Year pending]',
@@ -463,37 +716,150 @@ export const PROJECTS = [
       },
     ],
     stack: [
-      'Graph Representation',
+      'React 18',
+      'Python',
+      'FastAPI',
       'Graph Coloring',
-      'Interference Detection',
-      'Frequency Channel Allocation',
-      'Algorithm Benchmarking',
-      'Interactive 2D/3D Visualization',
+      'Greedy',
+      'Welsh-Powell',
+      'Backtracking',
+      'SQLite / MySQL',
     ],
     summary:
-      'NetColor is an interactive network optimization and graph-coloring simulator designed to model wireless communication networks, visualize interference between network nodes, and optimize frequency-channel allocation.',
+      'A graph-based network frequency allocation simulator modeling wireless towers as vertices and co-channel interference links as edges—applying Greedy, Welsh-Powell, Backtracking, and DSATUR graph coloring across a React 18 and Python FastAPI full-stack architecture.',
     caseStudy: {
+      tagline:
+        'Constraint: For every interference edge (u, v) ∈ E, Color(u) ≠ Color(v) — minimizing channels toward chromatic number χ(G).',
       overview:
-        'NetColor is an interactive network optimization and graph-coloring simulator designed to model wireless communication networks, visualize interference between network nodes, and optimize frequency-channel allocation. [Editable placeholder — add extended project overview here.]',
-      problemStatement:
-        '[Editable placeholder — define co-channel wireless interference constraints and graph-coloring objectives.]',
+        'NetColor is a Graph-Based Tower Allocation and Network Frequency Allocation Simulator applying Discrete Mathematics and Graph Theory to wireless network planning. Network towers are modeled as vertices (V), overlapping interference links as edges (E), and frequency channels as colors—delivering automated conflict detection and scalable spectrum allocation through an interactive full-stack web simulator.',
+      problemStatement: [
+        'Resource Conflict: Nearby communication towers sharing frequencies cause signal interference and degraded network performance.',
+        'Manual Allocation Fails & Wastes Spectrum: As networks scale, manual channel assignment becomes computationally intractable, causing human errors, wasted limited spectrum, and unresolvable co-channel conflicts.',
+      ],
       ourApproach:
-        '[Editable placeholder — outline how graph coloring algorithms and 2D/3D visualization help explore channel allocation.]',
+        'Converts real wireless tower topologies into formal graph models and executes conflict-free channel assignment across an integrated software pipeline:',
+      approachModules: [
+        {
+          num: '01',
+          name: 'Input & Graph Construction',
+          status: 'Topology',
+          description:
+            'Capture tower details and interference relationships via a structured React interface and construct an adjacency-based graph representation.',
+        },
+        {
+          num: '02',
+          name: 'Algorithm Execution',
+          status: 'Graph Engine',
+          description:
+            'Run graph coloring solvers—Greedy for fast assignment, Welsh-Powell for degree-ordered efficiency, Backtracking for optimal chromatic solutions, plus DSATUR comparisons.',
+        },
+        {
+          num: '03',
+          name: 'Conflict Validation & Metrics',
+          status: 'Verification',
+          description:
+            'Validate Color(u) ≠ Color(v) across every interfering edge (u, v) ∈ E while computing chromatic bounds, vertex degrees, graph density, and channel counts.',
+        },
+        {
+          num: '04',
+          name: 'Interactive Output & Dashboard',
+          status: 'Visualization',
+          description:
+            'Display color-coded 2D/3D interference graphs, frequency channel distribution charts, algorithm benchmark comparisons, and conflict diagnostics.',
+        },
+      ],
       keyFeatures: [
-        'Interactive 2D/3D Graph Representation & Interference Detection across nodes',
-        'Frequency Channel Allocation & Algorithm Benchmarking (DSATUR, Greedy, Welsh-Powell)',
-        '[Editable placeholder — add additional verified simulation details here]',
+        'Formal Graph Representation — Models network towers as vertices (V), interference links as edges (E), and frequency assignments as colors anchored by chromatic number χ(G).',
+        'Multi-Algorithm Graph Coloring — Supports Greedy, Welsh-Powell (degree-ordered), Backtracking (optimal chromatic bound), and DSATUR solver comparisons.',
+        'Automated Conflict Detection — Programmatically checks adjacency constraints so no two interfering towers share a frequency channel.',
+        'Interactive 2D/3D Graph Visualizer — Explore spatial transceiver nodes, interfering edges, degree metrics, and assigned channel labels interactively.',
+        'Persistent Full-Stack Telemetry — Stores tower topologies, interference edges, allocations, and run history in SQLite or MySQL via Python FastAPI.',
       ],
       technologyStack: [
-        'Graph Coloring',
-        'Algorithm Benchmarking',
-        'Interactive 2D/3D Visualization',
-        '[Editable placeholder — add language and visualization libraries]',
+        'React 18',
+        'Vite',
+        'Axios REST API',
+        'Python',
+        'FastAPI',
+        'Greedy Coloring',
+        'Welsh-Powell',
+        'Backtracking',
+        'DSATUR',
+        'SQLite',
+        'MySQL',
+      ],
+      stackGroups: [
+        {
+          label: 'Frontend',
+          items: ['React 18', 'Vite', 'Axios REST API', 'Interactive 2D/3D Graph UI'],
+        },
+        {
+          label: 'Backend',
+          items: ['Python', 'FastAPI'],
+        },
+        {
+          label: 'Graph Engine & Algorithms',
+          items: [
+            'Custom Graph Builder',
+            'Greedy',
+            'Welsh-Powell',
+            'Backtracking',
+            'DSATUR',
+            'Conflict Detector',
+          ],
+        },
+        {
+          label: 'Database',
+          items: ['SQLite', 'MySQL'],
+        },
       ],
       systemArchitecture:
-        '[Editable placeholder — describe graph topology modeling, coloring solver pipeline, and 3D canvas view.]',
+        'Structured around a four-layer client-server architecture separating interactive network visualization from asynchronous FastAPI graph solving and relational persistence:',
+      architectureLayers: [
+        {
+          layer: '01 — User Input & Frontend',
+          details:
+            'Users enter network and tower details and inspect spatial graphs through the React 18 + Vite interface, with Axios handling REST API requests.',
+        },
+        {
+          layer: '02 — API & Backend Processing',
+          details:
+            'Python + FastAPI serves as an asynchronous API layer validating incoming topologies, managing business logic, and routing solver executions.',
+        },
+        {
+          layer: '03 — Graph Processing & Database',
+          details:
+            'Custom Graph Engine modules (graph builder, Greedy / Welsh-Powell / Backtracking coloring solvers, conflict detector) compute metrics, assign channels, and persist towers, edges, and allocations in SQLite or MySQL.',
+        },
+        {
+          layer: '04 — Output & Visualization',
+          details:
+            'Processed channel allocations, detected conflicts, chromatic statistics, and algorithm benchmarks return to the frontend for interactive 2D/3D rendering.',
+        },
+      ],
       challengesAndLearnings:
-        '[Editable placeholder — summarize algorithmic insights and visualization engineering takeaways.]',
+        'Bridging theoretical Discrete Mathematics with an interactive software tool clarified how algorithm choice and topological graph structure shape wireless spectrum efficiency.',
+      challengeItems: [
+        {
+          title: 'Chromatic Bounds vs. Runtime Trade-offs',
+          details:
+            'Understanding chromatic number χ(G) as the theoretical lower bound while balancing fast Greedy heuristics, degree-ordered Welsh-Powell ordering, and exact Backtracking search.',
+        },
+        {
+          title: 'Use Cases Across Network Engineering',
+          details:
+            'Applies directly to mobile network frequency allocation, wireless network management, interference detection, and large-scale resource scheduling.',
+        },
+        {
+          title: 'Planned Future Scope (G6_NetColor Deck)',
+          details:
+            'Covers comparing additional advanced coloring algorithms, integrating real-world geographical tower coordinates, supporting dynamic topology updates, and scaling performance for larger networks.',
+        },
+      ],
+      accuracyNotes: [
+        'Content reflects the G6_NetColor Canva presentation (Problem Statement, Mathematical Model, Four-Layer Architecture, Stack, Use Cases, and Future Scope) and verified repository UI views.',
+        'Backend solver stack reflects React 18, Vite, Axios, Python + FastAPI, and SQLite/MySQL as documented in the presentation, with DSATUR also represented in the verified dashboard screenshot.',
+      ],
       links: {
         githubUrl: null,
         liveDemoUrl: null,
